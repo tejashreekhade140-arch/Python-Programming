@@ -50,19 +50,19 @@ class Student:
 
 # Q8: Report generation function
 
-def report():
+    def report(self):
 
-    print("\nReport generating...")
+        print("\nReport generating...")
 
-    time.sleep(2)
+        time.sleep(2)
 
-    print("Report generated successfully!")
+        print("Report generated successfully!")
 
 
 # Main program
 
 # Create object
-s1 = Student(101, "Rahul")
+s1 = Student(101, "Tejashree")
 
 # Set marks
 s1.set_marks(85)
@@ -70,13 +70,15 @@ s1.set_marks(85)
 # Display details
 s1.display()
 
+s1.report()
 # Q8: Create thread
-t1 = threading.Thread(target=report)
+#t1 = threading.Thread(target=report)
+
 
 # Start thread
-t1.start()
+#t1.start()
 
 # Wait for thread
-t1.join()
+#t1.join()
 
 print("\nProgram completed successfully!")
