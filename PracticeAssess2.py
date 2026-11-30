@@ -36,3 +36,20 @@ class Temperature:
     def celsius_to_fahrenheit(c):
         return (c * 9/5) + 32
 print(Temperature.celsius_to_fahrenheit(30))
+
+# container
+class Student:
+    def __init__(self,name):
+        self.name = name
+class Department:
+    def __init__(self):
+        self.students = []
+    def add_student(self,s):
+        self.students.append(s)
+    def show(self):
+        for s in self.students:
+            print(s.name)
+d = Department()
+d.add_student(Student("Amit"))
+d.add_student(Student("Riya"))
+d.show()
