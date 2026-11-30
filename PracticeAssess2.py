@@ -16,3 +16,16 @@ print("Enter values for comparison")
 ob3 = A(int(input("Enter first object 3 value: ")))
 ob4 = A(int(input("Enter first object 4 value: ")))
 print(ob3 == ob4)
+
+# Delegate Demo
+class Engine:
+    def start(self):
+        print("Engine Started")
+class Car:
+    def __init__(self):
+        self.engine = Engine()
+    def drive(self):
+        self.engine.start()
+        print("Car Moving")
+c = Car()
+c.drive()
